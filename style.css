@@ -1,0 +1,19 @@
+
+
+.blue{
+    color: rgb(20, 20, 225);
+    background-color: aquamarine;
+    text-align: center;
+    text-decoration: underline;
+    text-decoration-style: dotted;
+    text-transform: lovercase;
+
+   
+}
+.pink{
+    color: rgb(140, 52, 222);  
+}
+
+#manish{
+    color: #e2ff3b;
+}
