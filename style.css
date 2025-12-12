@@ -7,13 +7,37 @@
     text-decoration: underline;
     text-decoration-style: dotted;
     text-transform: lovercase;
+    text-shadow: -20px 10px 5px red;
+    letter-spacing: normal;
+    word-spacing: 5px;
+    line-height: 2.5;
+;
+
 
    
 }
 .pink{
-    color: rgb(140, 52, 222);  
+    color: rgb(140, 52, 222); 
+    font-size: 50px; 
+    font-weight: 300;
+    font-family: roboto;
+    font-style: italic;
+
 }
 
 #manish{
     color: #e2ff3b;
+}
+
+.box{
+    height: 100px;
+    width: 100px;
+    margin: 5px;
+    border: 2px solid blue;
+    border-bottom-left-radius:20px;
+    padding: 5px 10px;
+  
+    
+
+
 }

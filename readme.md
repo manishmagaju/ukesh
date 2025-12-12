@@ -55,4 +55,76 @@ text decoration style
 text transform 
 --text-transform: lovercase;
 
+text shadow
+-- text shadow : 5px 10px 20px black;
+         hori(-2px)  ver(-2px)  spread color
+
+letter- spacing
+--letter-spacing: normal,2px ,-5px;    
+
+word spacing
+wod-spacing :normal,2px,-10px;
+
+line height
+line-height:normal,10% ,30px;
+
+## font properties
+--font-size : 20px;
+--font-weight : normal /bold/ lighter/bolder/(100-900)
+--font-family :serif/roboto;
+--font-style : al/italic/oblique
+
+## box model
+-margin
+-border
+-padding
+-content
+
+## height
+-it is used to set the height of the content
+-height:20px;
+
+## width
+-it is used  to set the width of the content
+-width: 20px;
+
+## border
+--it is used to set border in the content
+--border-width;2px;
+--boder-style: solid,dotted,dashed;
+--border-colour:black,blue,pink;
+-------shorthand
+-------border:2px solid pink
+
+## border radius
+--it is used to round the corner if div
+-- border-radius:10px;
+-- border-radius:100px;
+--border-top-left-radius:20px;
+
+## padding
+--padding: 20px
+--padding-left/right/bottom/top: 20px;
+--------shorthand
+--------padding: 5px 10px 15px 20px;
+-------- padding: 5px 10px;   vertical, horizontal
+
+## margin
+--margin: 20px
+--margin-left/right/bottom/top: 20px;
+--------shorthand
+--------margin: 5px 10px 15px 20px;
+-------- margin: 5px 10px;   vertical, horizontal
+
+## display  property
+
+## visibility
+
+## alpha channel
+
+## flexbox property
+
+## flexbox direction
+
+
 
