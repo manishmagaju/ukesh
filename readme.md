@@ -143,7 +143,47 @@ note:when we apply hidden the will be hidden but the space is set or reserved
 ## flexbox property
 -it  is one dimensonal layout method for arranging item in row and column.
 
-## flexbox direction
+## flexbox model
+--.tldr
 
+## flexbox direction
+--it shows the direction of flexbox;
+--flexbox-direction: row;(default)
+--flexbox-direction: column;
+--flexbox-direction: row-reverse
+--flexbox-direction: column-reverse;
+
+## flex properties
+-it is for flex container
+-justify content : flex-start,flex-end,center,space-evenly,left,right(main axis)
+-align-item :  flex-start,flex-end,center,space-evenly,left,right(cross axis)
+
+
+## css flexbox order 
+.box1{
+   order2
+}
+.box2{
+   order1
+}
+
+## cursor changing property
+.container{
+   cursor:pointer,zoomin,zoomout;
+}
+
+## box shadow
+box-shadow : 2px 2px 5px red
+            hor ver  spre color
+
+
+## opacity
+--(0-1)
+--.div{opacity:0.5}
+
+## pseudo -class concept
+.box1:hover{
+    background-color: aquamarine;
+}
 
 

@@ -1,18 +1,48 @@
 
-
-.box{
-    width: 200px;
-    height: 200px;
-    background-color: #ff0000ff;
-    
+.container{
+    height: 450px;
+    width:450px;
+    background-color: aqua;
+    display: flex;
+    box-shadow: 5px 15px 10px pink
+ 
+   
+}
+.container:first-child{
+    cursor: pointer;
 }
 
+.box1{
+    height: 80px;
+    width: 80px;
+    background-color: brown;
+    order: 2
 
-   
+}
 
-.pink{
-    color: rgba(140, 52, 222); 
-    font-size: 50px; 
-    font-weight: 900;
-    font-family: roboto;
+.box2{
+    height: 80px;
+    width: 80px;
+    background-color: brown;
+    order:5;
+
+}
+.box3{
+    height: 80px;
+    width: 80px;
+    background-color: brown;
+    order: 1;
+
+}
+.box4{
+    height: 80px;
+    width: 80px;
+    background-color: brown;
+
+}
+.box5{
+    height: 80px;
+    width: 80px;
+    background-color: brown;
+
 }
