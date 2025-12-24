@@ -116,13 +116,32 @@ line-height:normal,10% ,30px;
 --------margin: 5px 10px 15px 20px;
 -------- margin: 5px 10px;   vertical, horizontal
 
+## inline/block
+- inline- it takes the require space
+- block- it takes full width
+
 ## display  property
+display : inline/block/inline-block/none 
+inline- margin is not counted
+inline-block =margin is counted
+
 
 ## visibility
+visibility:visible,hidden;
+note:when we apply hidden the will be hidden but the space is set or reserved
 
 ## alpha channel
+-----RGBA(A denotes opacity(0-1))
+----color;rgba (22,232,12,0.5)
+
+-----HSLA(hue,saturation,lightness,alpha)
+ ----color;hsla (22,100%,50%,0.5)
+
+ -----hex with alpha
+ color:#ff000080~50%    (ef ff~100%)
 
 ## flexbox property
+-it  is one dimensonal layout method for arranging item in row and column.
 
 ## flexbox direction
 
